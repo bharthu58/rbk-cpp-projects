@@ -1,0 +1,23 @@
+Start testing: Sep 09 00:17 EDT
+----------------------------------------------------------
+1/1 Testing: Add and match simple orders
+1/1 Test: Add and match simple orders
+Command: "/home/bharthu/projects/matching_engine/build/matching_engine_tests" "Add and match simple orders"
+Directory: /home/bharthu/projects/matching_engine/build
+"Add and match simple orders" start time: Sep 09 00:17 EDT
+Output:
+----------------------------------------------------------
+Filters: "Add and match simple orders"
+Randomness seeded to: 1148158037
+===============================================================================
+All tests passed (3 assertions in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Add and match simple orders" end time: Sep 09 00:17 EDT
+"Add and match simple orders" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Sep 09 00:17 EDT
