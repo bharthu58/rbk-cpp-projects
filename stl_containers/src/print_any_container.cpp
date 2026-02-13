@@ -5,6 +5,12 @@
     #include <stack>
     #include <queue>
 
+    template<typename T1, typename T2>
+    std::ostream& operator<<(std::ostream& os, const std::pair<T1, T2>& p) {
+        os << "(" << p.first << ", " << p.second << ")";
+        return os;
+    }
+
     template <typename Container>
     void printContainer(const Container& container) {
         std::cout << "[";
